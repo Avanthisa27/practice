@@ -5,7 +5,7 @@ public class MessageService {
     }
 
     public String update() {
-        return "Hello from update branch!";
+        return "Hello from update branch";
     }
 
     public String newMessage() {
